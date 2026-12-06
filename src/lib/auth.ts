@@ -4,9 +4,9 @@ import { db } from "@/db";
 import * as schema from "@/db/schema";
 
 export const auth = betterAuth({
-  baseURL: process.env.BETTER_AUTH_URL || "https://vercel.app",
+  baseURL: process.env.BETTER_AUTH_URL || "https://meu-saas-d1cw.vercel.app",
   trustedOrigins: [
-    "https://vercel.app",
+    "https://meu-saas-d1cw.vercel.app",
     "http://localhost:3000",
   ],
   database: drizzleAdapter(db, { provider: "sqlite", schema }),
